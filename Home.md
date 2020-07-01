@@ -19,6 +19,8 @@ After that, add the installation path to ‘PATH’ environment variable of your
 
 Also have Java installed and included in the PATH variable to execute java commands from anywhere in your machine.
 
+![](https://fullstackdevelopr.files.wordpress.com/2020/06/image-76.png)
+
 All set.
 
 Let us explore how to use this tool now.
@@ -41,6 +43,7 @@ To create a new project template , run :
 
 jcli --create-project lollypopproj
 
+![](https://fullstackdevelopr.files.wordpress.com/2020/06/image-77.png)
 You can also use the short hand flag -new instead of --create-project:
 jcli -new lollypopproj
 This creates a new java project with src and out folders . src folder to keep the source files and out folder to keep the compiled files.
@@ -54,6 +57,8 @@ You need to first navigate into the root folder of the project just created
 To create a package use the below command from the project root folder:
 
 jcli --create-package com.lollypop.proj
+![](https://fullstackdevelopr.files.wordpress.com/2020/06/image-78.png)
+
 You can also use the shorthand -cp instead of –create-package:
 
 jcli -cp com.lollypop.proj
@@ -62,16 +67,21 @@ jcli -cp com.lollypop.proj
 To create a class use the below command with the fully qualified class name (along with the package):
 
 jcli --create-class com.lollypop.proj.Producer.java
+
+![](https://fullstackdevelopr.files.wordpress.com/2020/06/image-79.png)
+
 You can also use the shorthand -cc instead of –create-class:
 
 jcli -cp com.lollypop.proj.Producer.java
 
 This creates a class like below :
 
+![](https://fullstackdevelopr.files.wordpress.com/2020/06/image-80.png)
 
 You can edit the class from the root folder by executing the below command:
 
 jcli --edit com.lollypop.proj.Producer.java
+![](https://fullstackdevelopr.files.wordpress.com/2020/06/image-81.png)
 You can also use the shorthand -e instead of –edit:
 
 jcli -e com.lollypop.proj.Producer.java
@@ -80,7 +90,7 @@ This opens the class in a notepad.You can then enter your code, save and close i
 
 Let us create the Consumer class as well:
 
-
+![](https://fullstackdevelopr.files.wordpress.com/2020/06/image-82.png?w=1024)
 Now our classes are created.
 
 You can also create interfaces the same way using the below command:
@@ -92,12 +102,14 @@ Let’s compile them .
 To compile the project use the below command:
 
 jcli --compile
+
+![](https://fullstackdevelopr.files.wordpress.com/2020/06/image-83.png)
 You can also use the shorthand -c instead of –compile
 
 jcli -c
 
 All the classes got compiled successfully inside out folder:
-
+![](https://fullstackdevelopr.files.wordpress.com/2020/06/image-84.png)
 
 Now let’s execute the application
 
@@ -105,6 +117,7 @@ Now let’s execute the application
 To run the project , use the below command (again from the project root folder):
 
 jcli --run --main-class com.lollypop.proj.Consumer
+
 You need to specify the main class using –main-class flag for the tool to identify the class to be run.
 
 Note that the main class name doesn’t have .java or .class attached to it.
@@ -113,6 +126,7 @@ You can also use the shorthand -r instead of –run and -mc instead of –main-c
 
 jcli -r -mc com.lollypop.proj.Consumer
 
+![](https://fullstackdevelopr.files.wordpress.com/2020/06/image-85.png)
 There we are , the lollypops are ready!
 
 A java application created entirely on command line!
@@ -121,6 +135,7 @@ You can also delete classes , create any type of file using this tool.
 
 To know the entire options type : jcli –help:
 
+![](https://fullstackdevelopr.files.wordpress.com/2020/06/image-89.png)
 
 This project is rudimentary and doesn’t support adding libraries etc.
 
@@ -130,10 +145,13 @@ The tool even if not used alone , can be supplemented with any IDE’s you use ,
 
 Just open the terminal window and instead of creating packages, classes and interfaces by hand (which takes time), you can create them using jcli.
 
-## Creating a class in IntelliJ:
+### Creating a class in IntelliJ:
 
+![](https://fullstackdevelopr.files.wordpress.com/2020/06/image-86.png)
 
 ### Compiling and executing:
+
+![](https://fullstackdevelopr.files.wordpress.com/2020/06/image-87.png)
 
 
 In Eclipse , while creating the Java project choose the output folder as out (by default it is bin) and then you can use the commands : 
