@@ -46,7 +46,8 @@ jcli --create-project lollypopproj
 ![](https://fullstackdevelopr.files.wordpress.com/2020/06/image-77.png)
 You can also use the short hand flag -new instead of --create-project:
 jcli -new lollypopproj
-This creates a new java project with src and out folders . src folder to keep the source files and out folder to keep the compiled files.
+
+This creates a new java project with src and out folders- . src folder to keep the source files and out folder to keep the compiled files.
 
 
 ## Creating a package:
@@ -57,7 +58,9 @@ You need to first navigate into the root folder of the project just created
 To create a package use the below command from the project root folder:
 
 jcli --create-package com.lollypop.proj
+
 ![](https://fullstackdevelopr.files.wordpress.com/2020/06/image-78.png)
+
 
 You can also use the shorthand -cp instead of –create-package:
 
@@ -69,6 +72,7 @@ To create a class use the below command with the fully qualified class name (alo
 jcli --create-class com.lollypop.proj.Producer.java
 
 ![](https://fullstackdevelopr.files.wordpress.com/2020/06/image-79.png)
+
 
 You can also use the shorthand -cc instead of –create-class:
 
