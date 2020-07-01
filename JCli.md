@@ -13,7 +13,7 @@ Below is what the tool is capable of :
 ### Prerequisites:
 
 Install the software in your machine . 
-You can install from [here](https://www.dropbox.com/s/4x4yhez50ak7alt/jcli-1.0.msi?dl=0)
+You can install from [here](https://github.com/vijaysrj/jcli/releases/download/1.0/jcli-1.0.msi)
 
 After that, add the installation path to ‘PATH’ environment variable of your Windows machine so that you can execute it from anywhere
 
@@ -165,9 +165,9 @@ In Eclipse , while creating the Java project choose the output folder as out (by
 
 Java looks cooler with a command line tool , isn’t it?
 
-Download the project from here ( from Dropbox , you can skip creating an account while downloading):
+Download the project from [here](https://github.com/vijaysrj/jcli/releases/download/1.0/jcli-1.0.msi)
 
-[JCli](https://www.dropbox.com/s/4x4yhez50ak7alt/jcli-1.0.msi?dl=0)
+
 
 It is available only for Windows now.
 
